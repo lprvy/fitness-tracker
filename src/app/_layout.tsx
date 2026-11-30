@@ -91,13 +91,6 @@ function TabLayout() {
             ),
           }}
         />
-        {/* Hide default explore screen or any unused template paths */}
-        <Tabs.Screen
-          name="explore"
-          options={{
-            href: null,
-          }}
-        />
       </Tabs>
     </ThemeProvider>
   );
